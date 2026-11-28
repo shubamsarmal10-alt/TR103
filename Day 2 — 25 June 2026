@@ -1,0 +1,15 @@
+# Day 2 – 25 June 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Studied the structure and purpose of the COVID-19 dataset used for the project.
+- Identified the important dataset fields, including Province/State, Country/Region, Lat, Long, Date, Confirmed, Deaths, and Recovered.
+- Understood how country, date, and numerical information can be used to analyze the spread of COVID-19.
+- Defined analytical questions related to country-wise confirmed cases, reported deaths, recoveries, and trends over time.
+- Planned the initial steps required to load, inspect, and process the dataset using Python.
+
+### Learning Outcomes
+- Understood the structure of the COVID-19 dataset.
+- Learned how dataset columns support different analytical questions.
+- Developed an initial plan for the project workflow.
