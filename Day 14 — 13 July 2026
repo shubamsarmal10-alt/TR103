@@ -1,0 +1,16 @@
+# Day 14 – 13 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Started data visualization using Matplotlib and Seaborn.
+- Prepared country-wise confirmed case data for graphical representation.
+- Created bar charts to compare confirmed COVID-19 cases across selected countries.
+- Added chart titles, axis labels, and appropriate formatting.
+- Reviewed the charts to understand the differences in confirmed cases.
+- Organized the visualization code in the Jupyter Notebook.
+
+### Learning Outcomes
+- Learned how to represent numerical data using bar charts.
+- Practiced creating visualizations using Python libraries.
+- Understood how charts improve data interpretation.
