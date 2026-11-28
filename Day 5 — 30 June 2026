@@ -1,0 +1,16 @@
+# Day 5 – 30 June 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Checked the dataset for missing values using df.isnull().sum().
+- Examined the number of missing values in individual columns.
+- Checked for duplicate records using df.duplicated().
+- Inspected country and province names for formatting inconsistencies.
+- Examined numerical data for unusual or invalid values.
+- Identified the data-quality issues that required further cleaning.
+
+### Learning Outcomes
+- Learned how to detect missing data.
+- Practiced identifying duplicate records.
+- Understood the importance of data quality in analytical projects.
