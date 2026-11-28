@@ -1,0 +1,17 @@
+# Day 15 – 14 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Created visualizations for COVID-19 deaths and recovered cases.
+- Prepared country-wise death and recovery summaries for plotting.
+- Used bar charts to compare reported deaths and recovery figures across selected countries.
+- Added chart titles, labels, and readable formatting.
+- Reviewed the visual differences between deaths, recoveries, and confirmed cases.
+- Saved and organized visualization code in the notebook.
+
+### Learning Outcomes
+- Practiced visualizing multiple COVID-19 metrics.
+- Learned how to improve chart readability.
+- Understood the importance of visualization in comparative analysis.
+
