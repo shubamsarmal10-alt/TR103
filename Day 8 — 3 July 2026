@@ -1,0 +1,16 @@
+# Day 8 – 3 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Completed the initial data-cleaning and preprocessing workflow.
+- Rechecked missing values in the cleaned DataFrame.
+- Reviewed duplicate records and the data types of relevant columns.
+- Compared the cleaned dataset with the original data to understand the preprocessing changes.
+- Organized the data-loading and cleaning code into notebook sections.
+- Prepared the cleaned data for Exploratory Data Analysis.
+
+### Learning Outcomes
+- Learned how to validate cleaned data.
+- Understood the importance of preprocessing before EDA.
+- Organized the initial notebook workflow.
