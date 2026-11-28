@@ -1,0 +1,16 @@
+# Day 12 – 9 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Analyzed the Recovered column in the COVID-19 dataset.
+- Grouped recovery data by Country/Region for comparison.
+- Aggregated reported recovered case values using Pandas.
+- Sorted the country-wise recovery results.
+- Examined recovery statistics in relation to confirmed cases and deaths.
+- Prepared recovery-related data for visualization.
+
+### Learning Outcomes
+- Practiced recovery data aggregation.
+- Learned how to compare recovery statistics across countries.
+- Improved understanding of grouped data analysis.
