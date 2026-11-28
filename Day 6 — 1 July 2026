@@ -1,0 +1,16 @@
+# Day 6 – 1 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Began the data-cleaning process using Pandas.
+- Examined missing values in the dataset and determined appropriate handling methods for relevant columns.
+- Reviewed missing Province/State information and preserved country-level data where appropriate.
+- Applied selected cleaning operations to improve the quality of the dataset.
+- Checked the DataFrame after cleaning to verify the changes.
+- Prepared an initial cleaned dataset for further analysis.
+
+### Learning Outcomes
+- Practiced data-cleaning operations using Pandas.
+- Understood how missing values can affect analysis.
+- Learned to validate data after cleaning.
