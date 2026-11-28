@@ -1,0 +1,16 @@
+# Day 4 – 29 June 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Examined the overall dimensions of the COVID-19 dataset using df.shape.
+- Reviewed the dataset column names using df.columns.
+- Used df.info() to inspect data types and non-null counts.
+- Used df.describe() to understand the statistical distribution of numerical columns.
+- Examined the Confirmed, Deaths, and Recovered columns for basic numerical information.
+- Recorded the initial findings about the dataset structure and data types.
+
+### Learning Outcomes
+- Learned how to inspect DataFrame dimensions.
+- Practiced using info() and describe() for dataset understanding.
+- Understood the importance of data inspection before cleaning.
