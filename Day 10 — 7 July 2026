@@ -1,0 +1,16 @@
+# Day 10 – 7 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Performed country-wise analysis of confirmed COVID-19 cases.
+- Used Pandas groupby() to group the data according to Country/Region.
+- Aggregated confirmed case values for country-level comparison, considering the dataset structure.
+- Sorted the aggregated results in descending order.
+- Examined countries with higher reported confirmed case counts.
+- Prepared the country-wise results for visualization.
+
+### Learning Outcomes
+- Practiced groupby() operations in Pandas.
+- Learned how to aggregate and sort data.
+- Understood how grouped data supports country-level analysis.
