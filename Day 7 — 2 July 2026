@@ -1,0 +1,16 @@
+# Day 7 – 2 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Converted the Date column into a datetime format using Pandas.
+- Examined the data types of the Confirmed, Deaths, and Recovered columns.
+- Checked numerical columns to ensure they were suitable for calculations.
+- Reviewed Latitude and Longitude fields to understand their use in geographical analysis.
+- Verified the converted data types using df.dtypes.
+- Prepared the dataset for date-based analysis and numerical aggregation.
+
+### Learning Outcomes
+- Learned how to convert date columns into datetime format.
+- Practiced checking data types in Pandas.
+- Understood the importance of correct data types for analysis.
