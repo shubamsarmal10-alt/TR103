@@ -1,0 +1,16 @@
+# Day 9 – 6 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Started Exploratory Data Analysis on the cleaned COVID-19 dataset.
+- Examined the Confirmed, Deaths, and Recovered columns.
+- Calculated basic statistical measures using df.describe().
+- Reviewed minimum, maximum, mean, and other statistical values.
+- Explored the distribution and range of COVID-19 numerical data.
+- Identified suitable data grouping methods for country-wise analysis.
+
+### Learning Outcomes
+- Understood the purpose of Exploratory Data Analysis.
+- Practiced examining numerical data.
+- Learned how statistics support data interpretation.
