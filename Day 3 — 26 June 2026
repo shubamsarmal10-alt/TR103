@@ -1,0 +1,16 @@
+# Day 3 – 26 June 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Opened Jupyter Notebook and prepared a notebook for COVID-19 data analysis.
+- Imported Pandas and NumPy for data manipulation and numerical operations.
+- Imported Matplotlib and Seaborn for creating data visualizations.
+- Loaded the COVID-19 dataset into a Pandas DataFrame.
+- Displayed the first few records using df.head() and examined the last records using df.tail().
+- Reviewed the initial dataset values to understand the data format and contents.
+
+### Learning Outcomes
+- Learned how to import Python libraries used in data analysis.
+- Practiced loading datasets into Pandas.
+- Understood how to preview data using DataFrame methods.
