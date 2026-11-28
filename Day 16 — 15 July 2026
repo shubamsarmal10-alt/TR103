@@ -1,0 +1,16 @@
+# Day 16 – 15 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Performed time-based analysis using the Date column.
+- Organized COVID-19 data according to dates for trend analysis.
+- Examined how confirmed cases, deaths, and recoveries changed over time.
+- Created line charts to represent date-based COVID-19 trends.
+- Added date labels, chart titles, and axis formatting.
+- Reviewed the plotted trends to understand changes in reported COVID-19 statistics.
+
+### Learning Outcomes
+- Learned the basics of time-series data analysis.
+- Practiced creating line charts.
+- Understood how date-based visualization can reveal trends.
