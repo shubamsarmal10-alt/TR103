@@ -1,0 +1,16 @@
+# Day 11 – 8 July 2026
+
+## Project: COVID-19 Data Analysis
+
+### Work Completed
+- Analyzed COVID-19 death data across countries.
+- Grouped the dataset by Country/Region to examine death statistics.
+- Aggregated death-related values for country-wise comparison.
+- Sorted the results to identify countries with comparatively high reported death counts.
+- Reviewed the relationship between confirmed cases and deaths.
+- Prepared death-analysis results for further visualization.
+
+### Learning Outcomes
+- Learned how to perform country-wise death analysis.
+- Practiced aggregation and sorting of numerical data.
+- Understood how to compare different COVID-19 metrics.
